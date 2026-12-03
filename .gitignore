@@ -78,3 +78,6 @@ patch_*.py
 
 # Local Azure budget configuration
 /budget-body.json
+
+# Microsoft Word temporary lock files
+~$*.docx
