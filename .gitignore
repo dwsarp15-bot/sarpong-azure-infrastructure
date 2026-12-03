@@ -1,0 +1,72 @@
+﻿# Terraform state and local configuration
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+
+# Keep Terraform provider lock file
+!.terraform.lock.hcl
+
+# Secrets
+*.tfvars
+*.tfvars.json
+*.pem
+*.key
+.env
+.env.*
+
+# Databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.zip
+*.tfstate.backup
+Sarpong-Backups/
+
+# Temporary deployment folders
+deployment-check/
+deployment-clean/
+sarpong-deploy-stage/
+sarpong-final-deployment/
+sarpong-live-sync-package/
+
+# Temporary files
+*.log
+*.tmp
+*.txt
+!requirements.txt
+!**/requirements.txt
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Windows
+Thumbs.db
+Desktop.ini
+# Historical application backups
+deployment/sarpong1-before-*.py
+deployment/sarpong1-working*.py
+deployment/sarpong1.py.before-*
+deployment/requirements-before-*.txt
+# Additional backup protection
+*.backup
+*-backup*.json
+*-backup*.py
+*-before-*.py
+sarpong-auth-backup.json
+sarpong-app-roles.json
+
+
+# Temporary development and repair scripts
+fix_*.py
+patch_*.py
+
+# Root-level duplicate application copy
+/sarpong1.py
+
+# Temporary application repair utility
+/deployment/repair_sarpong.py
