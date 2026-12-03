@@ -81,3 +81,5 @@ patch_*.py
 
 # Microsoft Word temporary lock files
 ~$*.docx
+# Exclude Word documents from GitHub
+*.docx
