@@ -201,4 +201,4 @@ flowchart TB
 - 100% alert (£5.00).
 - 100% forecast alert.
 - Email notifications to the configured recipients.
-![Azure Cost Management Budget and Alerts](images/cost-budget.png)
+![Azure Cost Management Budget and Alerts](docs/images/cost-budget.png)
