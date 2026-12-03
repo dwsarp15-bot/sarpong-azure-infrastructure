@@ -148,3 +148,47 @@ This project provided practical experience in:
   Project status:** Initial Azure infrastructure and application deployment completed.
 
   Author: Sarpong Gadgets Ltd  Azure Infrastructure Portfolio Project
+
+
+   12. Azure Architecture Diagram
+
+The following diagram illustrates the deployed Sarpong cloud infrastructure.
+
+```mermaid
+flowchart TB
+    U["Sales Employees and Administrator"]
+    B["Web Browser - HTTPS"]
+
+    subgraph AZ["Microsoft Azure - Central India"]
+        subgraph RG["Resource Group: rg-sarpong-learning"]
+            ASP["Linux App Service Plan - F1 Free"]
+            WEB["Linux Web App"]
+            APP["Python 3.14 - Streamlit Application"]
+            MI["System-assigned Managed Identity"]
+            LOG["App Service Application Logging"]
+
+            ASP --> WEB
+            WEB --> APP
+            WEB -.-> MI
+            WEB -.-> LOG
+        end
+    end
+
+    TF["Terraform - Infrastructure as Code"]
+    GH["GitHub - Source Code Repository"]
+
+    U --> B
+    B --> WEB
+    TF --> RG
+    GH --> TF
+```
+
+  Architecture explanation:
+
+- Employees access the application through a web browser using HTTPS.
+- Azure App Service hosts the Python Streamlit application.
+- The Linux F1 App Service Plan provides the hosting environment.
+- Terraform provisions and manages the Azure infrastructure.
+- GitHub stores the project's source code and Terraform configuration.
+- Managed Identity provides an application identity for future Azure service integrations.
+- Application logging supports troubleshooting and monitoring.
