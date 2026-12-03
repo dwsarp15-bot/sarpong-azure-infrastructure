@@ -192,3 +192,12 @@ flowchart TB
 - GitHub stores the project's source code and Terraform configuration.
 - Managed Identity provides an application identity for future Azure service integrations.
 - Application logging supports troubleshooting and monitoring.
+   
+
+    13. Azure Cost Management and Budget Alerts, documenting:
+- £5 monthly Azure budget (GBP).
+- 50% alert (£2.50).
+- 80% alert (£4.00).
+- 100% alert (£5.00).
+- 100% forecast alert.
+- Email notifications to the configured recipients.
