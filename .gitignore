@@ -70,3 +70,8 @@ patch_*.py
 
 # Temporary application repair utility
 /deployment/repair_sarpong.py
+# Prevent accidental exposure of credentials
+*.secret
+*credentials*
+
+
