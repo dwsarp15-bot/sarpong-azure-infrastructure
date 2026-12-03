@@ -150,7 +150,7 @@ This project provided practical experience in:
   Author: Sarpong Gadgets Ltd  Azure Infrastructure Portfolio Project
 
 
-   12. Azure Architecture Diagram
+             12 Azure Architecture Diagram
 
 The following diagram illustrates the deployed Sarpong cloud infrastructure.
 
@@ -194,10 +194,11 @@ flowchart TB
 - Application logging supports troubleshooting and monitoring.
    
 
-    13. Azure Cost Management and Budget Alerts, documenting:
+        13 Azure Cost Management and Budget Alerts, documenting:
 - £5 monthly Azure budget (GBP).
 - 50% alert (£2.50).
 - 80% alert (£4.00).
 - 100% alert (£5.00).
 - 100% forecast alert.
 - Email notifications to the configured recipients.
+![Azure Cost Management Budget and Alerts](images/cost-budget.png)
