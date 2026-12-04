@@ -1,4 +1,4 @@
-﻿# Sarpong Ltd â€“ Azure Cloud Infrastructure and Sales Management System
+# Sarpong Ltd  Azure Cloud Infrastructure and Sales Management System
 
 ## 1. Project Overview
 
@@ -75,7 +75,7 @@ The initial architecture contains the following components:
 | Component | Purpose | Implementation status |
 |---|---|---|
 | Azure Resource Group | Organises project resources | Deployed |
-| Azure App Service Plan | Provides application hosting | Deployed â€“ F1 Free |
+| Azure App Service Plan | Provides application hosting | Deployed  F1 Free |
 | Azure Linux Web App | Hosts the Streamlit application | Deployed |
 | Python | Application programming language | Implemented |
 | Streamlit | Web application framework | Implemented |
@@ -198,7 +198,7 @@ The deployment process separates application deployment from infrastructure prov
 
 ---
 
-## 6. Infrastructure as Code â€“ Terraform
+## 6. Infrastructure as Code  Terraform
 
 Terraform was used to provision and manage the Azure infrastructure.
 
@@ -351,7 +351,7 @@ As Sarpong Ltd grows, the architecture can be expanded to introduce additional s
 
 The following enhancements are planned but are **not part of the currently deployed infrastructure**.
 
-### Phase 2 â€“ Virtual Network and Network Security Groups
+### Phase 2  Virtual Network and Network Security Groups
 
 **Proposed services:**
 - Azure Virtual Network (VNet)
@@ -395,7 +395,7 @@ When the business requires private connectivity and has an approved hosting budg
 6. Test the required network access.
 7. Document the resulting traffic controls.
 
-### Phase 3 â€“ Azure Key Vault
+### Phase 3  Azure Key Vault
 
 **Proposed service:** Azure Key Vault Standard.
 
@@ -429,7 +429,7 @@ The service was therefore deferred to maintain a simpler initial deployment and 
 5. Configure the application to retrieve approved secrets.
 6. Test access and document the security implementation.
 
-### Phase 4 â€“ Managed Database
+### Phase 4  Managed Database
 
 **Proposed service:** Azure SQL Database.
 
@@ -453,7 +453,7 @@ SQLite provides sufficient functionality for the demonstration workload.
 
 A separate managed database would introduce additional recurring costs, which would need to be justified by business growth and operational requirements.
 
-### Phase 5 â€“ Monitoring and Operational Management
+### Phase 5  Monitoring and Operational Management
 
 **Proposed services:**
 - Azure Application Insights.
@@ -474,7 +474,7 @@ These services would support:
 
 The current project has enabled application logging, but a complete centralised monitoring solution remains a future enhancement.
 
-### Phase 6 â€“ Backup, Recovery and Availability
+### Phase 6  Backup, Recovery and Availability
 
 Future improvements will include:
 
@@ -493,7 +493,7 @@ The business's desired 24/7 availability objective will require an appropriate s
 | Azure VNet | Network isolation | Deferred |
 | Subnets | Network segmentation | Deferred |
 | NSG | Network traffic control | Deferred |
-| App Service VNet Integration | Private network connectivity | Deferred â€“ requires higher App Service tier |
+| App Service VNet Integration | Private network connectivity | Deferred  requires higher App Service tier |
 | Azure Key Vault | Secrets and certificate management | Deferred |
 | Azure SQL Database | Scalable relational data storage | Deferred |
 | Application Insights | Application monitoring | Future enhancement |
@@ -593,7 +593,7 @@ The source code, Terraform configuration, deployment files and supporting docume
 
 ---
 
-**Project:** Sarpong Ltd â€“ Azure Cloud Infrastructure and Sales Management System
+**Project:** Sarpong Ltd  Azure Cloud Infrastructure and Sales Management System
 
 **Infrastructure as Code:** Terraform
 
@@ -606,3 +606,6 @@ The source code, Terraform configuration, deployment files and supporting docume
 **Authentication:** Microsoft Entra ID
 
 **Documentation status:** Updated to distinguish deployed infrastructure from planned future enhancements.
+## Azure Network Architecture
+
+![Sarpong Azure Network Architecture](docs/images/sarpong-azure-network-architecture.png)
