@@ -117,6 +117,9 @@ The initial architecture contains the following components:
 ```
 
 The application is accessed through its Azure-hosted HTTPS endpoint.
+
+The application uses role-based navigation to separate administrative activities from sales activities.
+
 ### Azure Infrastructure Network Architecture
 
 The following diagram illustrates the network architecture and Azure services supporting the Sarpong Ltd Sales Management System.
@@ -142,34 +145,7 @@ To provide Sarpong Ltd with a secure, reliable and cost-conscious cloud-based sa
 
 *Note: This diagram illustrates the proposed architecture. Azure SQL, Key Vault, Application Insights, Log Analytics and advanced network isolation are not currently deployed in the initial Azure environment.*
 
-### Azure Infrastructure Network Architecture
 
-The following diagram illustrates the network architecture and Azure services supporting the Sarpong Ltd Sales Management System.
-
-![Sarpong Azure Network Architecture](docs/images/azure-network-architecture.png)
-
-**Definition**
-
-The Azure Infrastructure Network Architecture illustrates how employees and administrators access the cloud-based sales application through the internet and how Azure services support security, data management and monitoring.
-
-**Architecture Summary**
-
-1. **Users:** Sales employees manage customers and record sales. Administrators manage user accounts.
-2. **Internet Access:** Connects users to the Azure-hosted application.
-3. **Azure App Service:** Hosts the Python Streamlit application.
-4. **Security:** HTTPS, DDoS protection, Managed Identity and Microsoft Entra ID support secure access.
-5. **Data Management:** Azure SQL Database and Key Vault are illustrated as supporting data and secrets management.
-6. **Monitoring:** Application Insights and Log Analytics support monitoring and troubleshooting.
-7. **Business Benefits:** Centralised sales management, accessibility, security and cost efficiency.
-
-**Architecture Objective**
-
-To provide Sarpong Ltd with a secure, reliable and cost-conscious cloud-based sales management solution, reducing dependence on Excel spreadsheets and paper records.
-
-*Note: This diagram illustrates the proposed architecture. Azure SQL, Key Vault, Application Insights, Log Analytics and advanced network isolation are not currently deployed in the initial Azure environment.*
-
-
-The application uses role-based navigation to separate administrative activities from sales activities.
 
 ---
 
