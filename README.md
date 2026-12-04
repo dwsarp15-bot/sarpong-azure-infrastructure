@@ -129,6 +129,7 @@ The following diagram illustrates the network architecture and Azure services su
 **Definition**
 
 The Azure Infrastructure Network Architecture illustrates how Sarpong Ltd's cloud-based Sales Management System is structured on Microsoft Azure. It shows how employees and administrators securely access the application through the internet, how Azure services support the application, and how security, monitoring and data management are incorporated.
+
 **Architecture Summary**
 
 1. **Users:** Sales employees manage customers and record sales. Administrators manage user accounts.
@@ -143,7 +144,6 @@ The Azure Infrastructure Network Architecture illustrates how Sarpong Ltd's clou
 
 To provide Sarpong Ltd with a secure, reliable and cost-conscious cloud-based sales management solution, reducing dependence on Excel spreadsheets and paper records.
 
-*Note: This diagram illustrates the proposed architecture. Azure SQL, Key Vault, Application Insights, Log Analytics and advanced network isolation are not currently deployed in the initial Azure environment.*
 
 
 
