@@ -123,8 +123,8 @@ The application uses role-based navigation to separate administrative activities
 ### Azure Infrastructure Network Architecture
 
 The following diagram illustrates the network architecture and Azure services supporting the Sarpong Ltd Sales Management System.
+![Sarpong Azure Network Architecture](docs/images/sarpong-azure-network-architecture.png)
 
-![Sarpong Azure Network Architecture](docs/images/azure-network-architecture.png)
 
 **Definition**
 
@@ -608,4 +608,3 @@ The source code, Terraform configuration, deployment files and supporting docume
 **Documentation status:** Updated to distinguish deployed infrastructure from planned future enhancements.
 ## Azure Network Architecture
 
-![Sarpong Azure Network Architecture](docs/images/sarpong-azure-network-architecture.png)
