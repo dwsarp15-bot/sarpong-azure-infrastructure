@@ -126,7 +126,6 @@ The following diagram illustrates the network architecture and Azure services su
 ![Sarpong Azure Network Architecture](docs/images/sarpong-azure-network-architecture.png)
 
 
-**Definition**
 
 The Azure Infrastructure Network Architecture illustrates how Sarpong Ltd's cloud-based Sales Management System is structured on Microsoft Azure. It shows how employees and administrators securely access the application through the internet, how Azure services support the application, and how security, monitoring and data management are incorporated.
 
@@ -606,5 +605,5 @@ The source code, Terraform configuration, deployment files and supporting docume
 **Authentication:** Microsoft Entra ID
 
 **Documentation status:** Updated to distinguish deployed infrastructure from planned future enhancements.
-## Azure Network Architecture
+
 
