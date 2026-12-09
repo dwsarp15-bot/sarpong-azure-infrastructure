@@ -34,4 +34,6 @@ jobs:
           context: ./deployment
           file: ./deployment/Dockerfile
           push: true
-          tags: ghcr.io/dwsarp15-bot/sarpong-sales-app:1.0
+          tags: |
+            ghcr.io/dwsarp15-bot/sarpong-sales-app:1.0
+            ghcr.io/dwsarp15-bot/sarpong-sales-app:${{ github.sha }}
