@@ -32,5 +32,6 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: ./deployment
-          push: true
+          file: ./deployment/Dockerfile`n          push: true
           tags: ghcr.io/dwsarp15-bot/sarpong-sales-app:1.0
+
