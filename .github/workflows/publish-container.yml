@@ -1,4 +1,4 @@
-name: Build and Publish Sarpong Docker Image
+﻿name: Build and Publish Sarpong Docker Image
 
 on:
   push:
@@ -32,6 +32,6 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: ./deployment
-          file: ./deployment/Dockerfile`n          push: true
+          file: ./deployment/Dockerfile
+          push: true
           tags: ghcr.io/dwsarp15-bot/sarpong-sales-app:1.0
-
