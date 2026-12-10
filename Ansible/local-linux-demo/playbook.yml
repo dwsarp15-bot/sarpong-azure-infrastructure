@@ -1,0 +1,44 @@
+---
+- name: Configure Sarpong Linux Environment
+  hosts: local
+  become: true
+  gather_facts: true
+
+  tasks:
+    - name: Update Ubuntu package cache
+      ansible.builtin.apt:
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Ensure essential packages are installed
+      ansible.builtin.apt:
+        name:
+          - git
+          - python3
+          - curl
+        state: present
+
+    - name: Create Sarpong demonstration directory
+      ansible.builtin.file:
+        path: /opt/sarpong-ansible-demo
+        state: directory
+        mode: '0755'
+
+    - name: Deploy Sarpong configuration file
+      ansible.builtin.copy:
+        dest: /opt/sarpong-ansible-demo/config.txt
+        content: |
+          Sarpong Linux Configuration
+          Managed by Ansible
+          Environment: Ubuntu WSL2
+        mode: '0644'
+
+    - name: Verify configuration deployment
+      ansible.builtin.command:
+        cmd: cat /opt/sarpong-ansible-demo/config.txt
+      register: config_result
+      changed_when: false
+
+    - name: Display deployment confirmation
+      ansible.builtin.debug:
+        var: config_result.stdout
