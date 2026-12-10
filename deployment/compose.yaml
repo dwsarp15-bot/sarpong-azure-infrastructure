@@ -1,0 +1,17 @@
+﻿services:
+  sarpong:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sarpong-sales-app:1.0
+    container_name: sarpong-compose
+    ports:
+      - "8003:8000"
+    environment:
+      SARPONG_DB_PATH: /home/data/sarpong.db
+    volumes:
+      - sarpong-compose-data:/home/data
+    restart: unless-stopped
+
+volumes:
+  sarpong-compose-data:

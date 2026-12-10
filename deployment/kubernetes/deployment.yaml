@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sarpong-sales
+  namespace: sarpong
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: sarpong-sales
+  template:
+    metadata:
+      labels:
+        app: sarpong-sales
+    spec:
+      containers:
+        - name: sarpong-sales
+          image: sarpong-sales-app:1.0
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8000
+          env:
+            - name: SARPONG_DB_PATH
+              value: /home/data/sarpong.db
+          volumeMounts:
+            - name: sarpong-storage
+              mountPath: /home/data
+      volumes:
+        - name: sarpong-storage
+          persistentVolumeClaim:
+            claimName: sarpong-data
