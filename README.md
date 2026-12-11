@@ -53,6 +53,74 @@ Azure App Service provides the hosting environment.
 
 The initial infrastructure was designed around a small Azure environment that could support the application without unnecessary hosting costs.
 
+![Sarpong Ltd Azure Cloud and DevOps Network Architecture](docs/images/sarpong-network-coordination.png)
+
+
+1. Azure Architecture and Design
+
+The Sarpong Ltd project brings together Azure infrastructure, application hosting, identity management and DevOps tools to demonstrate how a business application can be deployed, managed and maintained in a modern cloud environment.
+
+The architecture combines three main areas: Microsoft Azure, GitHub and CI/CD, and a local DevOps environment running on Windows with WSL2 Ubuntu. Each has a different purpose, but together they demonstrate the main stages involved in managing an application and its supporting infrastructure, from provisioning and development through to deployment, monitoring and maintenance.
+
+2. Microsoft Azure Infrastructure
+
+The production application is hosted in Microsoft Azure within the resource group `rg-sarpong-learning`. Terraform was used to provision the resource group, App Service Plan and Linux Web App.
+
+The application is built with Python and Streamlit and runs on Azure App Service using the Free F1 service plan in Central India. Users access the sales management system through a web browser over HTTPS.
+
+Microsoft Entra ID handles authentication and provides separate Admin and Sales roles. The App Service managed identity is used for authorised Microsoft Graph operations, including employee account management.
+
+The application stores customer, product and sales records in an SQLite database. Azure App Service metrics and application logs provide visibility into resource usage and application activity. I also configured a monthly Azure budget of £5, with alerts at 50%, 80% and 100%, to keep cloud spending under control.
+
+3. GitHub and CI/CD
+
+GitHub is used to manage the project source code, Terraform files, Docker configuration, Kubernetes manifests, Ansible playbooks and documentation. It also provides a history of changes through Git version control.
+
+GitHub Actions introduces automation into the development and deployment process. The workflow connects changes in the repository with application build and delivery activities. Docker images can be published to GitHub Container Registry (GHCR), providing a central location for storing container images.
+
+The project also incorporates Azure OpenID Connect (OIDC) authentication, allowing GitHub Actions to authenticate with Azure without relying on long lived client secrets. This provides the foundation for a more secure automated deployment process.
+
+4. Terraform and Ansible
+
+Terraform and Ansible are used for two different but related infrastructure tasks.
+
+Terraform manages the Azure infrastructure through code, making it possible to define, provision and maintain resources consistently rather than creating everything manually through the Azure Portal.
+
+Ansible is used in the local Ubuntu environment to demonstrate configuration management. The playbooks automate tasks such as managing packages, configuring services and checking system configuration.
+
+Together, these tools demonstrate how infrastructure can be provisioned and systems configured in a repeatable way.
+
+5. Docker and Kubernetes
+
+Docker is used to package the Python and Streamlit application into a container, including its required dependencies. Docker Compose provides a consistent way to run the application locally and manage its configuration, port mapping and persistent data.
+
+Kubernetes takes this further by demonstrating how containerised applications can be managed within a cluster. I used Minikube on my local Windows and WSL2 Ubuntu environment to deploy the application and practise managing pods, replicas, services and persistent storage.
+
+I also tested Kubernetes self healing by deleting a running application pod and observing Kubernetes automatically create a replacement to maintain the desired number of replicas.
+
+This provides practical experience with container orchestration without the additional cost of deploying Azure Kubernetes Service (AKS).
+
+6. How the Architecture Works Together
+
+The different technologies form part of one infrastructure and application management process. Terraform provisions the Azure environment, while Azure App Service hosts the application. Microsoft Entra ID manages user authentication, and Azure monitoring provides visibility into application performance and resource consumption.
+
+GitHub maintains the project code and configuration, while GitHub Actions provides the automation for building and delivering application changes. Docker packages the application, and GHCR stores its container images. Kubernetes demonstrates how those containers can be managed, while Ansible automates system configuration.
+
+This combination has allowed me to gain practical experience across cloud infrastructure, identity and access management, automation, containerisation, orchestration and application deployment.
+
+7. Future Improvements
+
+The project is designed to grow as I develop my Azure infrastructure and DevOps skills. Future improvements include Azure Virtual Network integration, Network Security Groups, Key Vault, Azure SQL Database and Azure Kubernetes Service.
+
+These components are planned enhancements and have not yet been deployed. My current focus has been to build a working Azure hosted application, demonstrate the supporting infrastructure and gain practical experience with the tools used to manage modern cloud environments.
+
+
+
+
+
+
+
+
 ### Architecture Diagram
 
 
