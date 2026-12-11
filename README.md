@@ -56,13 +56,13 @@ The initial infrastructure was designed around a small Azure environment that co
 ![Sarpong Ltd Azure Cloud and DevOps Network Architecture](docs/images/sarpong-network-coordination.png)
 
 
-###1. Azure Architecture and Design
+### Azure Architecture and Design
 
 The Sarpong Ltd project brings together Azure infrastructure, application hosting, identity management and DevOps tools to demonstrate how a business application can be deployed, managed and maintained in a modern cloud environment.
 
 The architecture combines three main areas: Microsoft Azure, GitHub and CI/CD, and a local DevOps environment running on Windows with WSL2 Ubuntu. Each has a different purpose, but together they demonstrate the main stages involved in managing an application and its supporting infrastructure, from provisioning and development through to deployment, monitoring and maintenance.
 
-###2. Microsoft Azure Infrastructure
+### Microsoft Azure Infrastructure
 
 The production application is hosted in Microsoft Azure within the resource group `rg-sarpong-learning`. Terraform was used to provision the resource group, App Service Plan and Linux Web App.
 
@@ -72,7 +72,7 @@ Microsoft Entra ID handles authentication and provides separate Admin and Sales 
 
 The application stores customer, product and sales records in an SQLite database. Azure App Service metrics and application logs provide visibility into resource usage and application activity. I also configured a monthly Azure budget of £5, with alerts at 50%, 80% and 100%, to keep cloud spending under control.
 
-###3. GitHub and CI/CD
+### GitHub and CI/CD
 
 GitHub is used to manage the project source code, Terraform files, Docker configuration, Kubernetes manifests, Ansible playbooks and documentation. It also provides a history of changes through Git version control.
 
@@ -80,7 +80,7 @@ GitHub Actions introduces automation into the development and deployment process
 
 The project also incorporates Azure OpenID Connect (OIDC) authentication, allowing GitHub Actions to authenticate with Azure without relying on long lived client secrets. This provides the foundation for a more secure automated deployment process.
 
-###4. Terraform and Ansible
+### Terraform and Ansible
 
 Terraform and Ansible are used for two different but related infrastructure tasks.
 
@@ -90,7 +90,7 @@ Ansible is used in the local Ubuntu environment to demonstrate configuration man
 
 Together, these tools demonstrate how infrastructure can be provisioned and systems configured in a repeatable way.
 
-###5. Docker and Kubernetes
+### Docker and Kubernetes
 
 Docker is used to package the Python and Streamlit application into a container, including its required dependencies. Docker Compose provides a consistent way to run the application locally and manage its configuration, port mapping and persistent data.
 
@@ -100,7 +100,7 @@ I also tested Kubernetes self healing by deleting a running application pod and 
 
 This provides practical experience with container orchestration without the additional cost of deploying Azure Kubernetes Service (AKS).
 
-###6. How the Architecture Works Together
+### How the Architecture Works Together
 
 The different technologies form part of one infrastructure and application management process. Terraform provisions the Azure environment, while Azure App Service hosts the application. Microsoft Entra ID manages user authentication, and Azure monitoring provides visibility into application performance and resource consumption.
 
@@ -108,7 +108,7 @@ GitHub maintains the project code and configuration, while GitHub Actions provid
 
 This combination has allowed me to gain practical experience across cloud infrastructure, identity and access management, automation, containerisation, orchestration and application deployment.
 
-###7. Future Improvements
+### Future Improvements
 
 The project is designed to grow as I develop my Azure infrastructure and DevOps skills. Future improvements include Azure Virtual Network integration, Network Security Groups, Key Vault, Azure SQL Database and Azure Kubernetes Service.
 
