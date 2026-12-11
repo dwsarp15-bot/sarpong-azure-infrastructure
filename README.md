@@ -426,37 +426,37 @@ The infrastructure must solve the business problem, remain manageable and make f
 
 ## 15. Project Evidence and Screenshots
 
-The repository contains supporting screenshots and architecture evidence.
+### Azure Deployment Evidence
+
+The following screenshots demonstrate the deployed Azure infrastructure, cost controls, application operation and resource monitoring.
 
 **Azure Resource Group**
 
-
+![Azure Resource Group](docs/images/azure%20resource%20group.png)
 
 **Azure Cost Management Budget**
 
-
+![Azure Cost Management Budget](docs/images/cost-budget.png)
 
 **Azure Deployment Location**
 
-
+![Azure Deployment Location](docs/images/location.png)
 
 **Application Data**
 
-
+![Application Data](docs/images/data.png)
 
 **Application Logs**
 
-
+![Application Logs](docs/images/logstream.png)
 
 **Azure CPU Metrics**
 
-
+![Azure CPU Metrics](docs/images/cpu.png)
 
 **Azure Memory Metrics**
 
-
-
-Additional application data screenshots are available in the `docs/images/` directory.
+![Azure Memory Metrics](docs/images/memory%20test.png)
 
 ## 16. Project Repository and Demonstrations
 
