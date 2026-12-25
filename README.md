@@ -4,23 +4,18 @@
 ## 1. Project Overview
 
 ### Situation
-
 Sarpong Ltd is a small business that previously managed its customers, products and sales using Excel spreadsheets and paper records. This approach made centralised record management, accessibility and business operations more difficult.
 
 ### Task
-
 I set out to design and build a cost effective, cloud hosted Sales Management System that would centralise business records, provide browser based access and establish a reliable Azure infrastructure to support the application.
 
 ### Action
-
 I developed the application and provisioned its Azure hosting infrastructure using Terraform. I implemented Microsoft Entra ID authentication to manage secure access and introduced Docker containerisation, local Kubernetes deployment, Ansible automation and GitHub Actions for automated container publishing and deployment.
 
 I also focused on infrastructure security, troubleshooting, operational monitoring and cost control throughout the project.
 
 ### Result
-
 The Azure hosted application is deployed and operational, providing a centralised system for managing customers, products and sales. I also completed practical demonstrations of Docker, Kubernetes and Ansible, alongside automated deployment workflows using GitHub Actions.
-
 The project gave me hands on experience in designing, implementing and managing cloud infrastructure, identity and access management, containerisation, automation and deployment, while keeping infrastructure costs low.
 
 **Project status:** Azure application deployed and operational. Docker, GitHub Actions, local Kubernetes and Ansible demonstrations completed.
